@@ -22,7 +22,7 @@ if ( ! defined( 'WPINC' ) ) {
 
 if ( ! defined( 'BOLDGRID_PPB_EOL_NOTICE' ) ) {
 	define( 'BOLDGRID_PPB_EOL_NOTICE', true );
-	require_once dirname( __FILE__ ) . '/includes/class-boldgrid-editor-eol-notice.php';
+	require_once __DIR__ . '/includes/class-boldgrid-editor-eol-notice.php';
 }
 
 // Define Editor version.
