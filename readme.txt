@@ -4,13 +4,15 @@ Tags: boldgrid, page builder, drag and drop, tinymce, editor, landing page
 Requires at least: 4.7
 Tested up to: 7.2
 Requires PHP: 7.4
-Stable tag: 1.27.16
+Stable tag: 1.27.17
 License: GPLv2 or later
 License URI: http://www.gnu.org/licenses/gpl-2.0.html
 
-Post and Page Builder is a standalone plugin which adds functionality to the existing TinyMCE Editor.
+No longer receiving updates, security patches, or new development. Support for active customers remains through Friday, February 12, 2027.
 
 == Description ==
+Post and Page Builder will no longer receive updates, security patches, or new development. Existing installs may continue to function, but compatibility with newer versions of WordPress may degrade over time. Templates and other content that come from our servers will no longer be available. Support for active customers remains available through Friday, February 12, 2027. On that date, this product and related services will be shut down, and product support will end.
+
 
 = What is the Post and Page Builder by BoldGrid? =
 
@@ -137,6 +139,9 @@ WordPress Editor.
 7. Adding Icons.
 
 == Changelog ==
+
+= 1.27.17 =
+* Notice: Added a dismissible admin notice that development and support for this product are ending.
 
 = 1.27.16 =
 * Security Update: Hardened WPForms form previews in the editor
@@ -1007,6 +1012,9 @@ Release Date: November 14th, 2017
 
 == Upgrade Notice ==
 
+= 1.27.17 =
+This is the final release. This plugin will no longer receive updates, security patches, or new development. Compatibility with newer versions of WordPress may degrade. Support for active customers remains available through Friday, February 12, 2027. On that date, product support will end.
+
 = 1.27.16 =
 This is a security update. All users are encouraged to update to this version.
 
@@ -1021,3 +1029,4 @@ This is a security update. All users are encouraged to update to this version.
 
 = 1.27.10 =
 This is a security update.  All users are encouraged to update to this version.
+
