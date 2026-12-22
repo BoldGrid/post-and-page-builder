@@ -1,6 +1,9 @@
 #!/usr/bin/env bash
 set -euo pipefail
 
+echo "Checking the built JavaScript"
+bin/check-dist-js.sh
+
 echo "Copying to Build Directory"
 rm -Rf build
 mkdir -p build/post-and-page-builder
