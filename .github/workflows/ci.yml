@@ -368,6 +368,9 @@ jobs:
       - name: Build
         run: npm run build
 
+      - name: Check the built JavaScript parses
+        run: bin/check-dist-js.sh
+
       # Builds the zip with production Composer dependencies; fails on development-only paths, missing built
       # assets, or an autoloader that cannot load the BoldGrid library.
       - name: Package
@@ -392,6 +395,9 @@ jobs:
       # The release workflow builds before it publishes, so the dist specs run against the same build.
       - name: Build
         run: npm run build
+
+      - name: Check the built JavaScript parses
+        run: bin/check-dist-js.sh
 
       - name: Install Playwright Chromium
         run: npx playwright install --with-deps chromium

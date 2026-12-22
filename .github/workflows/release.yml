@@ -89,6 +89,9 @@ jobs:
       - name: Build
         run: npm run build
 
+      - name: Check the built JavaScript parses
+        run: bin/check-dist-js.sh
+
       - name: PHP syntax lint
         run: bin/php-lint.sh
 
