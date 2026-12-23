@@ -4,7 +4,7 @@ Tags: boldgrid, page builder, drag and drop, tinymce, editor, landing page
 Requires at least: 4.7
 Tested up to: 7.2
 Requires PHP: 7.4
-Stable tag: 1.27.17
+Stable tag: 1.27.18
 License: GPLv2 or later
 License URI: http://www.gnu.org/licenses/gpl-2.0.html
 
@@ -139,6 +139,9 @@ WordPress Editor.
 7. Adding Icons.
 
 == Changelog ==
+
+= 1.27.18 =
+* Bug Fix: The admin notice that development and support for this product are ending did not display, and now does.
 
 = 1.27.17 =
 * Notice: Added a dismissible admin notice that development and support for this product are ending.
@@ -1012,7 +1015,7 @@ Release Date: November 14th, 2017
 
 == Upgrade Notice ==
 
-= 1.27.17 =
+= 1.27.18 =
 This is the final release. This plugin will no longer receive updates, security patches, or new development. Compatibility with newer versions of WordPress may degrade. Support for active customers remains available through Friday, February 12, 2027. On that date, product support will end.
 
 = 1.27.16 =

@@ -10,10 +10,6 @@
 
 defined( 'ABSPATH' ) || exit;
 
-if ( class_exists( 'Boldgrid_Editor_Eol_Notice' ) ) {
-	return;
-}
-
 /**
  * Final notice that development and support for this product are ending.
  */
